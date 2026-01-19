@@ -1,0 +1,10 @@
+fastapi
+python-telegram-bot[ext]
+httpx
+sqlalchemy
+pydantic
+alembic
+psycopg2-binary
+uvicorn
+pydantic-settings
+apscheduler
